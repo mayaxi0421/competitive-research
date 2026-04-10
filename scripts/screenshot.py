@@ -17,7 +17,8 @@ async def screenshot_full_page(url: str, output_path: str) -> str:
         page = await context.new_page()
 
         print(f"📸 打开: {url}")
-        await page.goto(url, wait_until="networkidle", timeout=30000)
+        await page.goto(url, wait_until="domcontentloaded", timeout=30000)
+        await page.wait_for_timeout(2000)  # 等待 JS 渲染
 
         # 滚动触发懒加载
         await page.evaluate("""
