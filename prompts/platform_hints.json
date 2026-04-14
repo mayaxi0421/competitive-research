@@ -1,0 +1,90 @@
+{
+  "_comment": "平台特定配置。hostname 精确匹配（支持前缀 . 通配子域）。nav_selector 用于 nav_crawler 定位侧边栏，content_selector 用于判断内容已渲染，wait_ms 为最长等待时间。",
+
+  "bailian.console.aliyun.com": {
+    "nav_url": "https://bailian.console.aliyun.com/cn-beijing#/home",
+    "nav_selector": "[class*='left-menu__']",
+    "nav_item_selector": "[class*='menuItem__']",
+    "content_selector": "[class*='header-tab-item'], [class*='header-tab']",
+    "sidebar_selector": "[class*='left-menu__']",
+    "wait_ms": 25000,
+    "note": "百炼控制台，顶部 tab 导航 + 左侧侧边栏。CSS Modules 类名：left-menu__xxx（侧边栏容器），menuItem__xxx（菜单项），nav-menu-view__xxx（菜单视图）。需直接加载 /cn-beijing#/home。"
+  },
+
+  ".console.aliyun.com": {
+    "nav_selector": ".aliyun-console-base-nav-aside, [class*='ConsoleMenu'], nav",
+    "content_selector": ".aliyun-console-base-layout, #root > div > *, [class*='console-layout']",
+    "wait_ms": 20000,
+    "note": "阿里云控制台通用，session 过期会白屏跳转登录"
+  },
+
+  "console.bce.baidu.com": {
+    "nav_selector": "[class*='console-nav'], [class*='side-nav'], aside",
+    "content_selector": ".console-main, [class*='layout-main'], [class*='qiankun'], #microapp-container > *",
+    "wait_ms": 30000,
+    "note": "百度智能云控制台，qiankun 微前端，子应用 mount 比较慢"
+  },
+
+  "qianfan.cloud.baidu.com": {
+    "nav_selector": "[class*='qf-sider'], [class*='qf-nav'], aside",
+    "content_selector": ".qf-layout, [class*='qianfan'], #root > div > *",
+    "wait_ms": 25000,
+    "note": "百度千帆大模型平台"
+  },
+
+  "console.cloud.tencent.com": {
+    "nav_selector": "[class*='nav-left'], [class*='side-nav'], nav",
+    "content_selector": ".tccc-main, [class*='layout-content'], #app > div > *",
+    "wait_ms": 20000,
+    "note": "腾讯云控制台"
+  },
+
+  "console.volcengine.com": {
+    "nav_selector": "[class*='layout-sider'], [class*='sidebar'], aside",
+    "content_selector": "[class*='layout-content'], [class*='console-layout'], #root > div > *",
+    "wait_ms": 20000,
+    "note": "火山引擎控制台"
+  },
+
+  "platform.moonshot.cn": {
+    "nav_selector": "[class*='sidebar'], [class*='nav-list'], aside",
+    "content_selector": "[class*='layout'], [class*='content'], #root > div > *",
+    "wait_ms": 15000,
+    "note": "Moonshot / Kimi 平台"
+  },
+
+  "platform.stepfun.com": {
+    "nav_selector": "[class*='sidebar'], [class*='nav'], aside",
+    "content_selector": "[class*='layout'], [class*='main'], #root > div > *",
+    "wait_ms": 15000,
+    "note": "阶跃星辰平台"
+  },
+
+  "dashscope.aliyun.com": {
+    "nav_selector": "[class*='sidebar'], [class*='sider'], aside",
+    "content_selector": "[class*='layout'], [class*='content'], #root > div > *",
+    "wait_ms": 15000,
+    "note": "阿里云灵积模型服务"
+  },
+
+  "maas.aminer.cn": {
+    "nav_selector": "[class*='sidebar'], [class*='sider'], aside",
+    "content_selector": "[class*='layout'], [class*='content'], #root > div > *",
+    "wait_ms": 15000,
+    "note": "智谱 AI 平台"
+  },
+
+  "open.bigmodel.cn": {
+    "nav_selector": "[class*='sidebar'], [class*='nav'], aside",
+    "content_selector": "[class*='layout'], [class*='main'], #root > div > *",
+    "wait_ms": 15000,
+    "note": "智谱 BigModel 开放平台"
+  },
+
+  "console.siliconflow.cn": {
+    "nav_selector": "[class*='sidebar'], [class*='sider'], aside",
+    "content_selector": "[class*='layout'], [class*='content'], #root > div > *",
+    "wait_ms": 15000,
+    "note": "硅基流动控制台"
+  }
+}
